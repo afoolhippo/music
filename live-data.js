@@ -23,7 +23,7 @@ const liveEvents = [
     weekday: 'SUN',
     year: '2026',
     title: 'fun gumbo2026 CLIMAX2DAYS 千秋楽',
-    venue: '"blowin' new soul"',
+    venue: 'blowin new soul',
     area: '福岡市東区馬出2-20-30',
     start: '18:00～',
     performer: 'ムソートヒッポ(ユニット)',
