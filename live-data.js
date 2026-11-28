@@ -19,6 +19,36 @@ const liveEvents = [
   },
 
   {
+    monthDay: '12.27',
+    weekday: 'SUN',
+    year: '2026',
+    title: 'fun gumbo2026 CLIMAX2DAYS 千秋楽',
+    venue: 'blowin' new soul',
+    area: '福岡市東区馬出2-20-30',
+    start: '18:00～',
+    performer: 'ムソートヒッポ(ユニット)',
+    appearance: '18:30',
+    price: '2,000円',
+    coPerformers: '馬出ストンパーズ/田代裕之/マリモッシー(北九州)/マルツカ道/福崎正人',
+    isVisible: true
+  },
+
+  {
+    monthDay: '12.29',
+    weekday: 'TUE',
+    year: '2026',
+    title: 'ラウンジサウンズ 40人弾き語り忘年会',
+    venue: 'ブードゥーラウンジ',
+    area: '福岡市中央区舞鶴1-8-38 第19ラインビル4F',
+    start: '19;00～',
+    performer: 'a fool hippo(アコギ弾き語り1曲参加)',
+    appearance: '時間未定',
+    price: '2,000円+1ドリンクオーダー',
+    coPerformers: '全40人',
+    isVisible: true
+  },
+
+  {
     monthDay: '12.05',
     weekday: 'SAT',
     year: '2026',
