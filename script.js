@@ -14,7 +14,7 @@ if (liveList) {
         <dl>
           <div><dt>会場</dt><dd>${event.venue}<br><small>${event.area}</small></dd></div>
           ${isCompact ? '' : `<div><dt>開演</dt><dd>${event.start}</dd></div>`}
-　　　　　<div><dt>出演</dt><dd>${event.performer || 'a fool hippo'}<br><strong>${event.appearance}</strong></dd></div>
+　　　　　<div><dt>出演</dt><dd>${event.performer || 'a fool hippo'}<br>${event.appearance}</dd></div>
           <div class="notice-board__performers"><dt>共演</dt><dd>${event.coPerformers || '後日発表'}</dd></div>
           ${isCompact ? '' : `<div><dt>料金</dt><dd>${event.price}</dd></div>`}
         </dl>
