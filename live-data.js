@@ -3,20 +3,6 @@
 // isVisible: true で表示、false で非表示になります。
 const liveEvents = [
 
-  {
-    monthDay: '12.12',
-    weekday: 'SAT',
-    year: '2026',
-    title: 'ハコザキマルシェ',
-    venue: '九大箱崎サテライト',
-    area: '福岡市東区箱崎6-10-1',
-    start: '11:00～14:00',
-    performer: 'a fool hippo（ソロ）',
-    appearance: '出演時間未定',
-    price: '無料',
-    coPerformers: '未定',
-    isVisible: true
-  },
 
   {
     monthDay: '12.27',
