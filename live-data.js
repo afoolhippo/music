@@ -22,7 +22,7 @@ const liveEvents = [
   {
     monthDay: '1.5',
     weekday: 'TUE',
-    year: '2026',
+    year: '2027',
     title: 'ラウンジサウンズ',
     venue: 'ブードゥーラウンジ',
     area: '福岡市中央区舞鶴1-8-38 第19ラインビル4F',
