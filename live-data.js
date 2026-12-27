@@ -5,21 +5,6 @@ const liveEvents = [
 
 
   {
-    monthDay: '12.27',
-    weekday: 'SUN',
-    year: '2026',
-    title: 'fun gumbo2026 CLIMAX2DAYS 千秋楽',
-    venue: 'blowin new soul',
-    area: '福岡市東区馬出2-20-30',
-    start: '18:00～',
-    performer: 'ムソートヒッポ(ユニット)',
-    appearance: '18:30',
-    price: '2,000円',
-    coPerformers: '馬出ストンパーズ/田代裕之/マリモッシー(北九州)/マルツカ道/福崎正人',
-    isVisible: true
-  },
-
-  {
     monthDay: '12.29',
     weekday: 'TUE',
     year: '2026',
@@ -31,6 +16,21 @@ const liveEvents = [
     appearance: '時間未定',
     price: '2,000円+1ドリンクオーダー',
     coPerformers: '全40人',
+    isVisible: true
+  },
+
+  {
+    monthDay: '1.5',
+    weekday: 'TUE',
+    year: '2026',
+    title: 'ラウンジサウンズ',
+    venue: 'ブードゥーラウンジ',
+    area: '福岡市中央区舞鶴1-8-38 第19ラインビル4F',
+    start: '19:00～',
+    performer: 'a fool hippo(ソロ)',
+    appearance: '19:50',
+    price: '1,500円+1ドリンク',
+    coPerformers: 'あんどん馬鹿馬/カシミールナポレオン/エボニーとアイボリー/鈴木拓也',
     isVisible: true
   },
 
