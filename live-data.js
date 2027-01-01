@@ -5,21 +5,6 @@ const liveEvents = [
 
 
   {
-    monthDay: '12.29',
-    weekday: 'TUE',
-    year: '2026',
-    title: 'ラウンジサウンズ 40人弾き語り忘年会',
-    venue: 'ブードゥーラウンジ',
-    area: '福岡市中央区舞鶴1-8-38 第19ラインビル4F',
-    start: '19:00～',
-    performer: 'a fool hippo(アコギ弾き語り1曲参加)',
-    appearance: '時間未定',
-    price: '2,000円+1ドリンクオーダー',
-    coPerformers: '全40人',
-    isVisible: true
-  },
-
-  {
     monthDay: '1.5',
     weekday: 'TUE',
     year: '2027',
